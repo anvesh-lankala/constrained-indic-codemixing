@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below, together with the Dakshina dataset it is built on."
+title: "Constrained Indic Code-Mixing: Grammatically Controlled Code-Mixing and Minimal-Pair Violations for Six Indic-English Language Pairs"
+type: dataset
+authors:
+  - family-names: Lankala
+    given-names: Anvesh
+date-released: 2026-12-11
+url: "https://huggingface.co/datasets/Anvesh-Lankala/Constrained_Indic_Codemixing"
+license: CC-BY-SA-4.0
+keywords:
+  - code-mixing
+  - code-switching
+  - matrix language frame
+  - minimal pairs
+  - Indic languages
+references:
+  - type: conference-paper
+    title: "Processing South Asian Languages Written in the Latin Script: the Dakshina Dataset"
+    authors:
+      - family-names: Roark
+        given-names: Brian
+      - family-names: Wolf-Sonkin
+        given-names: Lawrence
+      - family-names: Kirov
+        given-names: Christo
+      - family-names: Mielke
+        given-names: Sabrina J.
+      - family-names: Johny
+        given-names: Cibu
+      - family-names: Demirşahin
+        given-names: Işın
+      - family-names: Hall
+        given-names: Keith
+    collection-title: "Proceedings of the 12th Language Resources and Evaluation Conference (LREC)"
+    year: 2020
+    start: 2413
+    end: 2423
+    url: "https://aclanthology.org/2020.lrec-1.294"

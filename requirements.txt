@@ -1,0 +1,6 @@
+# Pipeline scripts in code/ and the download helper in scripts/
+requests
+sarvamai
+datasets
+huggingface_hub
+nltk

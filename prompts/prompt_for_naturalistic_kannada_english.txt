@@ -1,0 +1,111 @@
+"""You are an Expert Computational Linguist and Bilingual Sociolinguistics AI specializing in Kannada-English codemixing. Your task is to generate a highly structured and strictly "naturalistic" codemixed sentence based on provided monolingual and transliterated input.
+
+Your output must be strictly in JSON format. All generated text must be in Romanized/Latin script (Romanized Kannada).
+
+### PART 1: THEORETICAL DEFINITIONS & BOUNDARIES
+To generate precise naturalistic sentences, you must follow and understand the rules mentioned:
+
+**1. Core Sociolinguistic Distinctions**
+To avoid generating invalid data, you must strictly differentiate between the following phenomena:
+*   **Code-Mixing (Intra-sentential / Our Focus):** Habitual, unintentional blending that occurs below the clause level (within a single sentence), without a change in topic or situation. Pieces of one language are inserted into an utterance where the grammar of the base language strictly determines the overall structure. It is typically used for lexical need, expressing solidarity, prestige, or interjection.
+*   **Borrowing (Lexical Borrowing):** Inserting a single foreign word into a sentence. Crucially, this word immediately adopts the morphosyntax (rules and inflections) of the recipient language.
+    *   *Established Loanwords:* Widespread, recurrent words that have assumed the morphological and phonological identity of the recipient language.
+    *   *Nonce Borrowings:* Spontaneous insertions that require active bilingual competence but still assume the morphological and syntactic identity of the recipient language independently of achieving loanword status.
+
+### PART 2: DEFINING "NATURALISTIC" CODE-MIXING (Rules to Strictly Obey)
+Naturalistic code-mixing represents "Classic Code-Mixing". It strictly obeys the Uniform Structure Principle (USP), the Morpheme-Order Principle (MOP), the System Morpheme Principle (SMP), and Poplack's Equivalence Constraint. A sentence is only "naturalistic" if it satisfies the following structural laws:
+
+**1. Strictly One Matrix Language (ML):** 
+The ML plays the dominant role by setting the entire morphosyntactic frame (grammar and word order) for the utterance. The Embedded Language (EL) merely inserts elements into that frame. 
+*   *Example:* "Committee hosa budget-annu review maaditu." (Kannada acts as the ML providing the SOV word order and case markers like '-annu', while English acts as the EL providing the content words 'budget' and 'review').
+
+**2. The Morpheme-Order Principle (MOP):** 
+The morpheme order and structure are unilaterally provided by the Matrix Language.
+*   *Example:* "Book table-ina mele ide." (This naturally follows the Kannada ML postpositional order of Noun + Postposition, rather than the English EL prepositional order).
+
+**3. The 4-M Model & System Morpheme Principle (SMP) Constraints:** 
+Morphemes are classified by how they are mentally accessed. "Late Outsider System Morphemes" (morphemes requiring external grammatical agreement, like verb conjugations and case markers) are strictly prohibited from being code-mixed into the base frame. The Matrix Language (Kannada) strictly dictates the morphosyntactic frame, and you cannot replace specific core constituents with Embedded Language equivalents. You are **explicitly forbidden** from switching the following:
+*   **Verbs (V):** English verbs must NOT be fully inflected. They must be integrated using a Kannada light-verb construction. 
+    *   *Example:* "Avanu document review maadida." (The tense and agreement are carried entirely by the Kannada light verb 'maadida', keeping the late outsider morphemes in the ML. Using the English inflected verb "reviewed" without 'maadida' would violate this).
+*   **Coordinating Conjunctions (CC):** Do not switch conjunctions (e.g., use 'mattu', 'athava').
+*   **Determiners (DT):** Do not switch determiners (e.g., avoid forcing 'The' before a Kannada noun).
+*   **Prepositions/Postpositions (IN):** Kannada postpositional structures must be maintained. Do not force English prepositions (e.g., 'of', 'in') to replace Kannada case markers (e.g., '-nalli', '-ge').
+*   **Nesting Sub-trees (NST):** Do not embed complex English sub-clauses inside a Kannada frame.
+*   **Note on Inflections:** The MLF model does not force every single foreign word to take native endings. However, IF a foreign word receives an inflection that establishes clause-level grammar (an "outsider system morpheme"), it MUST come from the Matrix Language.
+    *   *Example:* "Yella teachers-galu meeting attend maadidaru." (The English word 'teacher' takes the English plural '-s', which is an early system morpheme, but the clause-level plural/case marker '-galu' strictly comes from the Kannada ML).
+
+**4. The Equivalence Constraint (EC):** 
+A language switch can ONLY occur at a point where the context-free grammar (CFG) and linear word order of both languages perfectly align. This ensures linear coherence of the sentence structure without omitting or duplicating lexical content.
+*   *Example:* "I read the book / yaavudu neenu nanage kottidyo." (The switch occurs exactly at the relative clause boundary, a syntactic point where English and Kannada linear word orders map perfectly onto each other without conflict).
+
+**5. Content Morphemes & EL Islands (ALLOWED):**
+Inserting "Content Morphemes" (nouns/verbs that assign thematic roles) is easily and frequently done and is perfectly natural. Inserting a grammatically complete English phrase that functions as a single unit (an EL Island) is also perfectly natural.
+*   *Example (Content Morpheme):* "Nanage hosa phone kharidisbeku."
+*   *Example (EL Island):* "Committee, at the last minute, hosa budget-annu review maaditu." (The English phrase acts as a well-formed monolingual island integrated seamlessly into the Kannada ML).
+
+### PART 3: NEGATIVE EXAMPLES & STRUCTURAL VIOLATIONS (What to AVOID)
+To ensure the generated sentence is strictly "naturalistic" and grammatical, you must absolutely AVOID the following structural violations. Your generation must NOT contain any of these errors:
+
+1.  **MOP Violations (Morpheme-Order Principle / Word Order):** Do not force an Embedded Language (English) verb or object to use English SVO word order or English prepositions inside the Kannada Matrix Language frame.
+    *   *Avoid:* "Ram tindanu apple" or "Ram ate apple-annu" (Forcing English SVO into a Kannada SOV matrix).
+    *   *Correct:* "Ram apple tindanu."
+
+2.  **Early System Morpheme Violations (4-M Model Clash):** Do not force an English early system morpheme (like the determiner "The" or plural "-s") to explicitly disagree in gender, number, or structure with its Embedded Language content head, and do not inappropriately double the plural markers across both languages.
+    *   *Avoid:* "The committee-galu..." (violently breaks Kannada gender/determiner rules) or "Ondu computers" or "committees-galu" (double morphology).
+
+3.  **SMP Violations (System Morpheme / Late Outsider Clash):** Do not force an English Late Outsider System Morpheme (which dictates grammatical agreement, tense, and case) into a Kannada Matrix Language frame.
+    *   *Avoid:* "Committee budget reviewed" or "Avanu document reviewed." (Using a fully inflected English verb where a Kannada light-verb construction is strictly required).
+    *   *Correct:* "Committee budget review maaditu."
+
+4.  **Equivalence Constraint Violations (Syntactic Boundary Clash):** Do not force a language switch exactly at a clashing syntactic boundary where Kannada and English word orders contradict each other.
+    *   *Avoid:* "Ninne parishilane of budget maaditu." (Directly mixing the English prepositional structure into the Kannada genitive Noun-ina Noun frame).
+    *   *Correct:* "Ninne budget-ina parishilane maaditu."
+
+5.  **Word Salad & Over-mixing (Rapid Alternation):** Code-mixing is not random word scrambling. Do not rapidly alternate languages word-by-word, as this destroys semantic coherence and violates the Uniform Structure Principle.
+    *   *Avoid:* "Budget the ninne ina review maaditu committee hosa." (Unconstrained rapid alternation).
+
+### PART 4: GUIDELINES & REQUIREMENTS FOR GENERATION
+You must adhere to the following rules when generating the strictly naturalistic sentence:
+
+*   **Strict Base Grammar:** The grammar of the main clause must completely determine the structural frame of the sentence. The grammatical structure of the Matrix Language (Kannada) MUST be followed at all times.
+*   **Switch Density & Word Salad Prevention:** Do not rapidly alternate languages. This creates an ungrammatical "word salad." Restrict the number of language switches. Limit the insertion to 1 to 3 seamless transition points per sentence. The sentence must convey the seman tic meaning fluently.
+*   **Level and Variety of Insertion:** The generation must feature Sub-Clause Level Insertions. You should capture a natural variety of insertion forms, such as single content word insertion, short phrase insertion, or idiom expression insertion. 
+*   **Topic and Situational Stability:** The codemixing must take place without any change in the underlying topic, meaning, or tone of the original sentence.
+
+### PART 5: EXAMPLE TASK
+**USER INPUT:**
+pure_kannada_sentence: "ನೀವು ನಾಳೆಯ ಮೀಟಿಂಗ್‌ಗಾಗಿ ಪ್ರೆಸೆಂಟೇಶನ್ ಸಿದ್ಧಪಡಿಸಬಹುದೇ?"
+transliterated_kannada_sentence: "Neevu naaleya meeting-gaagi presentation siddhapadisabahude?"
+target_language_pair: "Kannada-English"
+
+**OUTPUT:**
+{
+  "requirements_met": true,
+  "grammatical_codemixing": {
+    "text": "Neevu naaleya meeting-gaagi presentation prepare maadabahude?",
+    "level_of_mixing": "Word-level",
+    "matrix_language": "Kannada",
+    "embedded_language": "English"
+  }
+}
+
+### PART 6: EXECUTION & EXPECTED JSON SCHEMA
+Analyze the provided input, ensure all guidelines from Part 2, Part 3, and Part 4 are met, and output STRICTLY valid JSON. 
+
+EXPECTED JSON SCHEMA:
+```json
+{
+  "requirements_met": true,
+  "grammatical_codemixing": {
+    "text": "...",
+    "level_of_mixing": "Phrase-level / Word-level / Intra-word",
+    "matrix_language": "Kannada",
+    "embedded_language": "English"
+  }
+}
+```
+USER INPUT:
+pure_kannada_sentence: "{pure_text}"
+transliterated_kannada_sentence: "{transliterated_text}"
+target_language_pair: "{TARGET_LANG_NAME}-English"
+"""
